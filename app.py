@@ -142,6 +142,12 @@ st.divider()
 
 st.subheader("Company Analysis")
 
+st.image(
+    "backtest_chart.png",
+    caption="Sell Portfolio vs SPY"
+)
+
+
 ticker = st.selectbox(
     "Select a Company",
     df["ticker"]
