@@ -111,12 +111,19 @@ cols = [
     "revenue_growth"
 ]
 
-st.dataframe(
+ranked = (
     df[cols]
     .sort_values(
         "sell_score",
         ascending=False
-    ),
+    )
+    .reset_index(drop=True)
+)
+
+ranked.index = ranked.index + 1
+
+st.dataframe(
+    ranked,
     use_container_width=True
 )
 
