@@ -11,6 +11,13 @@ st.set_page_config(
 df = pd.read_csv("sell_candidates.csv")
 
 st.title("📉 Sell Candidate Finder")
+st.info(
+    """
+    This application identifies stocks that may be at risk of future
+    underperformance using Scaled Total Accruals (STA) and revenue
+    deterioration metrics. Higher sell scores indicate greater risk.
+    """
+)
 
 st.markdown(
     """
